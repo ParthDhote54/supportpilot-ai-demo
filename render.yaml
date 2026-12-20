@@ -1,0 +1,7 @@
+services:
+  - type: web
+    runtime: static
+    name: supportpilot-ai
+    branch: main
+    buildCommand: test -s site/index.html
+    staticPublishPath: ./site

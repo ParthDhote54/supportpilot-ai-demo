@@ -1,0 +1,6 @@
+# Preserve the original fixture and deterministic generated outputs on checkout.
+/data/client-inbox.json -text
+/output/decisions.json text eol=lf
+/output/review.html text eol=lf
+/output/summary.md text eol=lf
+/site/index.html text eol=lf

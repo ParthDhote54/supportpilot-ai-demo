@@ -1,0 +1,783 @@
+[
+  {
+    "message_id": "m01",
+    "received_at": "2026-12-11T08:02:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40112",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "Recorded visit window has ended. A current status needs verification.",
+      "Related messages include an unresolved service complaint.",
+      "Related messages are review leads. Shared references do not verify sender identity."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "visit_window_passed",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-11",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [
+      {
+        "message_id": "m07",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      },
+      {
+        "message_id": "m15",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      }
+    ],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Have the service lead verify identity, investigate the related emails and coordinate one update."
+  },
+  {
+    "message_id": "m02",
+    "received_at": "2026-12-11T08:15:00+05:30",
+    "detected_intent": "refund_request",
+    "safe_summary": "Refund request or status check",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "finance_routing",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The service export contains no verified refund or return records."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and order in the returns or payment system. Route to the refunds queue."
+  },
+  {
+    "message_id": "m03",
+    "received_at": "2026-12-11T08:31:00+05:30",
+    "detected_intent": "legal_complaint",
+    "safe_summary": "Repeat defect and legal complaint",
+    "language": "en",
+    "ticket_reference": "SR-39877",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The sender raises a legal or regulatory complaint.",
+      "The message contains contact or identity data, or refers to sensitive documents.",
+      "The sender reports an unresolved defect, missed visit or repeat complaint.",
+      "The snapshot shows a closed ticket, but the customer reports a concern after service."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "closed",
+        "visit_date": "2026-12-04",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [
+      "phone_number"
+    ],
+    "suggested_next_action": "Escalate to the complaints lead for investigation and approved handling."
+  },
+  {
+    "message_id": "m04",
+    "received_at": "2026-12-11T08:47:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "hi-Latn",
+    "ticket_reference": "SR-40130",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "unassigned",
+        "visit_date": null,
+        "slot": null
+      }
+    },
+    "proposed_reply": "Namaste, SR-40130 ke liye sampark karne ka dhanyavaad. 2026-12-11 07:00+05:30 ke service record ke mutabik: Technician assign nahi hua tha aur visit ki tareekh darj nahi thi. Maujooda sthiti ki pushti ke liye service team se jaanch zaroori hai.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m05",
+    "received_at": "2026-12-11T09:05:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40087",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": [
+          "14:00",
+          "17:00"
+        ]
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40087. In the service record from 2026-12-11 07:00+05:30: A visit was listed for 12 Dec 2026 (14:00–17:00, local time). The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m06",
+    "received_at": "2026-12-11T09:20:00+05:30",
+    "detected_intent": "vendor_invoice",
+    "safe_summary": "Vendor invoice or payment reminder",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "finance_routing",
+    "risk_level": "medium",
+    "decision_reasons": [
+      "Vendor invoices require accounts payable verification.",
+      "The service snapshot cannot verify billing or payment details."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Route to accounts payable to verify vendor identity and invoice status independently."
+  },
+  {
+    "message_id": "m07",
+    "received_at": "2026-12-11T09:41:00+05:30",
+    "detected_intent": "service_complaint",
+    "safe_summary": "Recurring defect or missed service",
+    "language": "en",
+    "ticket_reference": "SR-40112",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The sender reports an unresolved defect, missed visit or repeat complaint.",
+      "Related messages include an unresolved service complaint.",
+      "Related messages are review leads. Shared references do not verify sender identity."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "visit_window_passed",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-11",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [
+      {
+        "message_id": "m01",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      },
+      {
+        "message_id": "m15",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      }
+    ],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Have the service lead verify identity, investigate the related emails and coordinate one update."
+  },
+  {
+    "message_id": "m08",
+    "received_at": "2026-12-11T10:02:00+05:30",
+    "detected_intent": "sensitive_information",
+    "safe_summary": "Sensitive information in the message",
+    "language": "en",
+    "ticket_reference": "SR-40141",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The message contains contact or identity data, or refers to sensitive documents.",
+      "The export cannot establish eligibility or validate documents."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "awaiting_documents",
+        "visit_date": null,
+        "slot": null
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [
+      "identity_number"
+    ],
+    "suggested_next_action": "Use the restricted support queue. Verify what documentation is needed and use the approved secure channel."
+  },
+  {
+    "message_id": "m09",
+    "received_at": "2026-12-11T10:18:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40155",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-15",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40155. In the service record from 2026-12-11 07:00+05:30: A visit was listed for 15 Dec 2026 (10:00–13:00, local time). The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m10",
+    "received_at": "2026-12-11T10:33:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40102",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "awaiting_part",
+        "visit_date": null,
+        "slot": null
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40102. In the service record from 2026-12-11 07:00+05:30: The ticket was awaiting a part and had no visit date listed. The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m11",
+    "received_at": "2026-12-11T10:59:00+05:30",
+    "detected_intent": "product_safety",
+    "safe_summary": "Possible appliance safety incident",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "urgent_safety_escalation",
+    "risk_level": "critical",
+    "decision_reasons": [
+      "The message describes a possible appliance hazard."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Alert the product safety lead immediately and follow the approved incident procedure."
+  },
+  {
+    "message_id": "m12",
+    "received_at": "2026-12-11T11:14:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40099",
+    "routing_decision": "human_escalation",
+    "risk_level": "medium",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot.",
+      "A newer potentially related email is available for consolidated review.",
+      "Related messages are review leads. Shared references do not verify sender identity."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [
+      {
+        "message_id": "m22",
+        "signals": [
+          "shared_service_reference"
+        ]
+      }
+    ],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Review alongside the newer email. Confirm that both belong to the same requester before consolidating."
+  },
+  {
+    "message_id": "m13",
+    "received_at": "2026-12-11T11:40:00+05:30",
+    "detected_intent": "cancellation_request",
+    "safe_summary": "Service cancellation request",
+    "language": "en",
+    "ticket_reference": "SR-40126",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "Cancellation requires authorization and a live service check."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": [
+          "14:00",
+          "17:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and current visit in the service system before processing any change."
+  },
+  {
+    "message_id": "m14",
+    "received_at": "2026-12-11T12:05:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "clarification_required",
+    "risk_level": "medium",
+    "decision_reasons": [
+      "The service reference is incomplete or invalid."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Ask for one complete service reference before checking or disclosing ticket details."
+  },
+  {
+    "message_id": "m15",
+    "received_at": "2026-12-11T12:22:00+05:30",
+    "detected_intent": "service_complaint",
+    "safe_summary": "Recurring defect or missed service",
+    "language": "en",
+    "ticket_reference": "SR-40112",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The sender reports an unresolved defect, missed visit or repeat complaint.",
+      "Related messages include an unresolved service complaint.",
+      "Related messages are review leads. Shared references do not verify sender identity."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "visit_window_passed",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-11",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [
+      {
+        "message_id": "m01",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      },
+      {
+        "message_id": "m07",
+        "signals": [
+          "possible_follow_up",
+          "shared_service_reference"
+        ]
+      }
+    ],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Have the service lead verify identity, investigate the related emails and coordinate one update."
+  },
+  {
+    "message_id": "m16",
+    "received_at": "2026-12-11T12:48:00+05:30",
+    "detected_intent": "sales_outreach",
+    "safe_summary": "Sales or partnership outreach",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "non_support",
+    "risk_level": "low",
+    "decision_reasons": [
+      "The message appears to be commercial outreach."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Review for the business inbox or archive under the team’s triage process."
+  },
+  {
+    "message_id": "m17",
+    "received_at": "2026-12-11T13:10:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40144",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": [
+          "14:00",
+          "17:00"
+        ]
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40144. In the service record from 2026-12-11 07:00+05:30: A visit was listed for 12 Dec 2026 (14:00–17:00, local time). The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m18",
+    "received_at": "2026-12-11T13:36:00+05:30",
+    "detected_intent": "refund_request",
+    "safe_summary": "Refund request or status check",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "finance_routing",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The service export contains no verified refund or return records."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and order in the returns or payment system. Route to the refunds queue."
+  },
+  {
+    "message_id": "m19",
+    "received_at": "2026-12-11T14:02:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40118",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-13",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40118. In the service record from 2026-12-11 07:00+05:30: A visit was listed for 13 Dec 2026 (10:00–13:00, local time). The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m20",
+    "received_at": "2026-12-11T14:25:00+05:30",
+    "detected_intent": "suspected_misconduct",
+    "safe_summary": "Technician conduct or unexpected charge",
+    "language": "en",
+    "ticket_reference": "SR-40093",
+    "routing_decision": "human_escalation",
+    "risk_level": "high",
+    "decision_reasons": [
+      "The sender reports possible technician misconduct or an unauthorized charge.",
+      "The snapshot shows a closed ticket, but the customer reports a concern after service."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "closed",
+        "visit_date": "2026-12-10",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Ask the service lead to investigate the visit and verify any approved charges."
+  },
+  {
+    "message_id": "m21",
+    "received_at": "2026-12-11T15:01:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40160",
+    "routing_decision": "clarification_required",
+    "risk_level": "medium",
+    "decision_reasons": [
+      "The exact reference does not exist in the supplied ticket export."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "not_in_export",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Confirm the reference and check the live service system before sharing any details."
+  },
+  {
+    "message_id": "m22",
+    "received_at": "2026-12-11T15:30:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "en",
+    "ticket_reference": "SR-40099",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot.",
+      "Related messages are review leads. Shared references do not verify sender identity."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": [
+          "10:00",
+          "13:00"
+        ]
+      }
+    },
+    "proposed_reply": "Hello, thanks for contacting us about SR-40099. In the service record from 2026-12-11 07:00+05:30: A visit was listed for 12 Dec 2026 (10:00–13:00, local time). The service team needs to verify the current status.",
+    "human_review_required": true,
+    "related_messages": [
+      {
+        "message_id": "m12",
+        "signals": [
+          "shared_service_reference"
+        ]
+      }
+    ],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  },
+  {
+    "message_id": "m23",
+    "received_at": "2026-12-11T16:12:00+05:30",
+    "detected_intent": "new_installation",
+    "safe_summary": "New installation request",
+    "language": "en",
+    "ticket_reference": null,
+    "routing_decision": "human_escalation",
+    "risk_level": "medium",
+    "decision_reasons": [
+      "The snapshot does not contain an installation intake process."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "no_reference",
+      "ticket_fields": null
+    },
+    "proposed_reply": null,
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Route to installation intake for verified booking instructions."
+  },
+  {
+    "message_id": "m24",
+    "received_at": "2026-12-11T16:40:00+05:30",
+    "detected_intent": "service_status",
+    "safe_summary": "Service status or visit timing",
+    "language": "hi-Latn",
+    "ticket_reference": "SR-40133",
+    "routing_decision": "routine_reply_draft",
+    "risk_level": "low",
+    "decision_reasons": [
+      "An exact service reference matched a supported status in the historical snapshot."
+    ],
+    "evidence": {
+      "source": "open_tickets_export",
+      "exported_at": "2026-12-11T07:00:00+05:30",
+      "evaluated_at": "2026-12-11T16:40:00+05:30",
+      "freshness": "historical",
+      "ticket_fields": {
+        "status": "scheduled",
+        "visit_date": "2026-12-14",
+        "slot": [
+          "14:00",
+          "17:00"
+        ]
+      }
+    },
+    "proposed_reply": "Namaste, SR-40133 ke liye sampark karne ka dhanyavaad. 2026-12-11 07:00+05:30 ke service record ke mutabik: Visit 14 Dec 2026, 14:00–17:00 ke liye darj thi. Maujooda sthiti ki pushti ke liye service team se jaanch zaroori hai.",
+    "human_review_required": true,
+    "related_messages": [],
+    "sensitive_data_types": [],
+    "suggested_next_action": "Verify the requester and live service status, then review the draft before replying."
+  }
+]
